@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Télécharger Cash Clash</title>
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    body {
+      font-family: 'Segoe UI', Roboto, -apple-system, Arial, sans-serif;
+      background: linear-gradient(160deg, #0d0a1c 0%, #1a1040 55%, #2e1065 100%);
+      color: #f4f2ff;
+      min-height: 100vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 24px;
+    }
+    .card {
+      max-width: 520px;
+      width: 100%;
+      background: rgba(255, 255, 255, 0.05);
+      border: 1px solid rgba(167, 139, 250, 0.25);
+      border-radius: 24px;
+      padding: 40px 32px;
+      text-align: center;
+      backdrop-filter: blur(10px);
+      box-shadow: 0 20px 60px rgba(0, 0, 0, 0.5);
+    }
+    .logo {
+      width: 84px;
+      height: 84px;
+      margin: 0 auto 20px;
+      background: rgba(124, 58, 237, 0.2);
+      border-radius: 22px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 40px;
+    }
+    h1 {
+      font-size: 30px;
+      font-weight: 800;
+      letter-spacing: 0.5px;
+      margin-bottom: 8px;
+    }
+    .subtitle {
+      color: #b9aef0;
+      font-size: 15px;
+      margin-bottom: 28px;
+    }
+    .btn {
+      display: block;
+      width: 100%;
+      padding: 16px;
+      border-radius: 16px;
+      background: linear-gradient(135deg, #7c3aed, #5b21b6);
+      color: #ffffff;
+      font-size: 17px;
+      font-weight: 700;
+      text-decoration: none;
+      border: none;
+      cursor: pointer;
+      transition: transform 0.15s ease, box-shadow 0.15s ease;
+      box-shadow: 0 8px 24px rgba(124, 58, 237, 0.35);
+    }
+    .btn:hover { transform: translateY(-2px); box-shadow: 0 12px 30px rgba(124, 58, 237, 0.5); }
+    .btn:active { transform: translateY(0); }
+    .btn .small { font-size: 12px; font-weight: 400; opacity: 0.85; display: block; margin-top: 2px; }
+    .infos {
+      margin-top: 28px;
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 10px;
+    }
+    .info {
+      background: rgba(255, 255, 255, 0.06);
+      border-radius: 14px;
+      padding: 12px 8px;
+    }
+    .info .value { font-size: 16px; font-weight: 700; color: #c4b5fd; }
+    .info .label { font-size: 11px; color: #8b81b8; margin-top: 2px; }
+    .note {
+      margin-top: 22px;
+      font-size: 12.5px;
+      color: #9b92c7;
+      line-height: 1.6;
+    }
+    .note a { color: #c4b5fd; }
+    .android-only { font-size: 11.5px; color: #6f66a0; margin-top: 16px; }
+  </style>
+</head>
+<body>
+  <div class="card">
+    <div class="logo">⚡</div>
+    <h1>Cash Clash</h1>
+    <p class="subtitle">Le quiz qui clash les records — joue, gagne, domine.</p>
+
+    <a class="btn" href="https://gemsbgspczadowanmmvi.supabase.co/storage/v1/object/public/apk/app-arm64-v8a-release.apk" download>
+      📲 Télécharger l'APK
+      <span class="small">Version 1.0.0 &nbsp;·&nbsp; Android 5.0+</span>
+    </a>
+
+    <div class="infos">
+      <div class="info">
+        <div class="value">21 Mo</div>
+        <div class="label">Taille</div>
+      </div>
+      <div class="info">
+        <div class="value">Arm64</div>
+        <div class="label">Processeur</div>
+      </div>
+      <div class="info">
+        <div class="value">100%</div>
+        <div class="label">Gratuit</div>
+      </div>
+    </div>
+
+    <p class="note">
+      L'APK ci-dessus convient à la grande majorité des téléphones (64 bits).
+      Un problème ? Télécharge la version adaptée à ton appareil :
+      <a href="https://gemsbgspczadowanmmvi.supabase.co/storage/v1/object/public/apk/app-armeabi-v7a-release.apk" download>anciens téléphones (32 bits)</a>
+      ·
+      <a href="https://gemsbgspczadowanmmvi.supabase.co/storage/v1/object/public/apk/app-x86_64-release.apk" download>émulateur PC</a>
+    </p>
+
+    <p class="note">
+      ⚠️ Au téléchargement, Android peut afficher un avertissement « application inconnue » :
+      c'est normal, clique sur <strong>Paramètres</strong> puis <strong>Autoriser cette source</strong>.
+    </p>
+
+    <p class="android-only">Connexion internet requise pour jouer en ligne.</p>
+  </div>
+</body>
+</html>
